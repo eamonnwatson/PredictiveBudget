@@ -8,12 +8,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
     <PackageReference Include="MudBlazor" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\PredictiveBudget.Application\PredictiveBudget.Application.csproj" />
     <ProjectReference Include="..\PredictiveBudget.Domain\PredictiveBudget.Domain.csproj" />
+    <ProjectReference Include="..\PredictiveBudget.Persistence\PredictiveBudget.Persistence.csproj" />
   </ItemGroup>
 </Project>
