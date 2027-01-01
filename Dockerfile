@@ -30,7 +30,7 @@ WORKDIR /app
 
 ENV ASPNETCORE_URLS=http://+:80
 ENV ASPNETCORE_ENVIRONMENT=Production
-ENV ConnectionStrings__BudgetDb=Data Source=/data/predictivebudget.db
+ENV ConnectionStrings__BudgetDb="Data Source=/data/predictivebudget.db"
 
 RUN mkdir /data
 
